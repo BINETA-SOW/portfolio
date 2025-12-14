@@ -1,0 +1,96 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+margin:0;
+padding:0;
+background-color: #f4f4f4;
+color: #333;
+line-height: 1.6;
+}
+
+header{
+background-color: #d8a7b1;
+color: #2b2b2b;
+text-align: center;
+padding: 40px 20px;
+}
+
+header h1 {
+font-size: 2.2rem;
+color: #2b2b2b;    
+}
+header p {
+font-size: 1rem;
+color: #4a4a4a;
+margin-bottom: 20px;
+}
+section{
+padding: 20px;
+margin: 10px auto;
+background: white;
+max-width: 800px;
+border-radius: 8px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+    color: #333;
+}
+
+.menu{
+list-style: none;
+display: flex;
+justify-content: center;
+gap: 20px;
+padding:0;
+margin-top: 20px;
+}
+
+.menu li a{
+text-decoration:none;
+color: white;
+font-weight: bold;
+}
+
+.menu li a:hover{
+    text-decoration:underline;
+}
+#skills ul{
+list-style: none;
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+}
+
+#skills li{
+background-color: #222;
+color: white;
+padding: 8px 12px;
+border-radius: 5px;
+font-size: 14px;
+
+}
+@media  (max-width: 768px) {
+}
+
+header{
+    padding: 20px 10px;
+    }
+    h1{
+        font-size: 24px;
+        }
+
+        .menu{
+flex-direction: column;
+gap: 10px;
+        }
+
+        section{
+margin: 15px 10px;
+padding: 15px;
+        }
